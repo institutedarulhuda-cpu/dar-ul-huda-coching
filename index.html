@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAR-UL-HUDA COACHING CENTER</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#f4f8f6,#eef5f1);
+  color:#333;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,#0f5132,#1fa36b);
+  color:#fff;
+  text-align:center;
+  padding:70px 20px;
+  position:relative;
+}
+header::after{
+  content:"☪";
+  position:absolute;
+  font-size:160px;
+  opacity:.06;
+  bottom:-20px;
+  right:-10px;
+}
+header h1{font-size:38px}
+header h2{font-family:'Amiri',serif;font-size:30px}
+header p{margin-top:10px}
+
+/* SECTION */
+section{padding:60px 20px;max-width:1100px;margin:auto}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{color:#0f5132;font-size:30px}
+.section-title span{font-family:'Amiri',serif;color:#1fa36b}
+
+/* CARDS */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.card{
+  background:rgba(255,255,255,.85);
+  backdrop-filter:blur(10px);
+  padding:28px;
+  border-radius:18px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+/* LIST */
+ul{list-style:none}
+ul li{margin:6px 0}
+ul li::before{content:"✔ ";color:#1fa36b;font-weight:bold}
+
+/* FORM */
+.form-box{
+  background:#fff;
+  padding:35px;
+  border-radius:22px;
+  box-shadow:0 15px 40px rgba(0,0,0,.12);
+  max-width:750px;
+  margin:auto;
+}
+input,select{
+  width:100%;
+  padding:12px 14px;
+  margin-bottom:14px;
+  border-radius:12px;
+  border:1px solid #ccc;
+}
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#198754,#1fa36b);
+  color:#fff;
+  font-size:16px;
+}
+button:disabled{opacity:.5}
+
+/* QR */
+#qrBox{
+  display:none;
+  text-align:center;
+  margin:20px 0;
+  padding:20px;
+  background:#eaf7f1;
+  border-radius:16px;
+}
+#feeText{
+  font-weight:600;
+  color:#0f5132;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  background:linear-gradient(135deg,#198754,#1fa36b);
+  color:#fff;
+  padding:30px 15px;
+  text-align:center;
+  line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>DAR-UL-HUDA COACHING CENTER</h1>
+  <h2>دارُ الهُدىٰ</h2>
+  <p>Online & Offline Classes Available</p>
+</header>
+
+<!-- CLASSES -->
+<section>
+<div class="section-title"><h2>📚 <span>Classes Offered</span></h2></div>
+<div class="cards">
+  <div class="card">
+    <h3>Academic Classes</h3>
+    <p>Class 5 to Class 12</p>
+  </div>
+  <div class="card">
+    <h3>Science Special</h3>
+    <p>Class 5 to 8 – Science Subjects</p>
+  </div>
+</div>
+</section>
+
+<!-- SUBJECTS -->
+<section>
+<div class="section-title"><h2>📖 <span>Subjects</span></h2></div>
+<div class="cards">
+  <div class="card">
+    <ul>
+      <li>Arabic</li>
+      <li>Islamic Theology</li>
+      <li>Islamic Studies</li>
+      <li>Islamic History</li>
+      <li>English</li>
+      <li>Bengali</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- TEACHER -->
+<section>
+<div class="section-title"><h2>👨‍🏫 <span>Teacher</span></h2></div>
+<div class="cards">
+  <div class="card">
+    <h3>MD Jahir Uddin Khan</h3>
+    <p>B.A (Hons)</p>
+    <p>B.Ed</p>
+  </div>
+</div>
+</section>
+
+<!-- ADMISSION -->
+<section>
+<div class="section-title"><h2>📝 <span>Online Admission</span></h2></div>
+
+<div class="form-box">
+<form id="admissionForm">
+
+<input id="name" placeholder="Student Name" required>
+<input type="date" id="dob" required>
+<input id="village" placeholder="Village" required>
+<input id="po" placeholder="P.O" required>
+<input id="ps" placeholder="P.S" required>
+<input id="district" placeholder="District" required>
+<input id="state" placeholder="State" required>
+<input id="pin" placeholder="PIN Code" pattern="[0-9]{6}" required>
+
+<select id="course" required>
+<option value="">Select Course / Class</option>
+<option value="Class 5–8 Without Science|300">Class 5–8 Without Science – ₹300</option>
+<option value="Class 5–8 With Science|400">Class 5–8 With Science – ₹400</option>
+<option value="Class 9–10 Without Science|500">Class 9–10 Without Science – ₹500</option>
+<option value="Class 11–12 Without Science|600">Class 11–12 Without Science – ₹600</option>
+<option value="Spoken Arabic|400">Spoken Arabic – ₹400</option>
+<option value="Tajweed Quran|400">Tajweed Quran – ₹400</option>
+</select>
+
+<!-- QR -->
+<div id="qrBox">
+  <div id="feeText"></div>
+  <p>📲 Scan QR & Pay First</p>
+  <img id="qrImg" width="200">
+  <p style="font-size:13px;margin-top:8px">
+    Payment complete হলে নিচের অপশনগুলো পূরণ করুন
+  </p>
+</div>
+
+<select id="payment" disabled>
+<option value="">Select Payment Method</option>
+<option>Google Pay</option>
+<option>PhonePe</option>
+<option>Paytm</option>
+</select>
+
+<input type="file" id="proof" accept="image/*,.pdf" disabled>
+
+<button id="submitBtn" disabled>Submit Admission</button>
+
+</form>
+</div>
+</section>
+
+<footer>
+📍 Furfura Sharif (Near Dada Hujur Mazar Sharif)<br>
+Jangipara, Hooghly – 712706<br>
+West Bengal
+</footer>
+
+<script>
+const course=document.getElementById("course");
+const qrBox=document.getElementById("qrBox");
+const qrImg=document.getElementById("qrImg");
+const feeText=document.getElementById("feeText");
+const payment=document.getElementById("payment");
+const proof=document.getElementById("proof");
+const submitBtn=document.getElementById("submitBtn");
+
+course.addEventListener("change",()=>{
+  if(!course.value){
+    qrBox.style.display="none";
+    return;
+  }
+  const [cname,fee]=course.value.split("|");
+  feeText.innerText=`Course: ${cname} | Fee: ₹${fee}`;
+  qrImg.src=`https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=7001256392@upi&pn=Dar-ul-Huda&am=${fee}&cu=INR`;
+  qrBox.style.display="block";
+  payment.disabled=false;
+  proof.disabled=false;
+});
+
+payment.addEventListener("change",checkEnable);
+proof.addEventListener("change",checkEnable);
+
+function checkEnable(){
+  submitBtn.disabled=!(payment.value && proof.files.length>0);
+}
+
+document.getElementById("admissionForm").onsubmit=function(e){
+  e.preventDefault();
+  const [cname,fee]=course.value.split("|");
+  const msg=`Admission Request
+Name: ${name.value}
+Course: ${cname}
+Fee: ₹${fee}
+Payment Method: ${payment.value}
+Payment proof attached manually`;
+  window.open("https://wa.me/917001256392?text="+encodeURIComponent(msg),"_blank");
+};
+</script>
+
+</body>
+</html>
